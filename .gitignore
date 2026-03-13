@@ -1,0 +1,23 @@
+# Created by https://www.toptal.com/developers/gitignore/api/venv
+# Edit at https://www.toptal.com/developers/gitignore?templates=venv
+
+### Vuejs ###
+
+node_modules/
+dist/
+npm-debug.log
+yarn-error.log
+
+### venv ###
+venv/
+__pycache__/
+
+### in Projet ignores ###
+migrate.py
+task_manager.py
+
+backend/temp/
+backend/uploads/
+
+# Environment Variables
+backend/.env
